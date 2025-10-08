@@ -6,7 +6,7 @@
 /*   By: amersha <amersha@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/26 12:13:30 by amersha           #+#    #+#             */
-/*   Updated: 2025/09/26 12:13:33 by amersha          ###   ########.fr       */
+/*   Updated: 2025/10/09 01:06:00 by amersha          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,18 +18,16 @@
 class Fixed {
 private:
     int                 _raw;
-    static const int    _fractionalBits; // always 8
+    static const int    _fractionalBits;
 
 public:
-    // Orthodox Canonical Form
-    Fixed();                      // Default constructor
-    Fixed(const Fixed& other);    // Copy constructor
-    Fixed& operator=(const Fixed& other); // Copy assignment operator
-    ~Fixed();                     // Destructor
+    Fixed();
+    Fixed(const Fixed& other);
+    Fixed& operator=(const Fixed& other);
+    ~Fixed();
 
-    // Accessors
-    int  getRawBits(void) const;          // must print a message
-    void setRawBits(int const raw);       // sets raw value
+    int  getRawBits(void) const;
+    void setRawBits(int const raw);
 };
 
-#endif // FIXED_HPP
+#endif

@@ -6,7 +6,7 @@
 /*   By: amersha <amersha@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/26 12:31:02 by amersha           #+#    #+#             */
-/*   Updated: 2025/09/26 12:31:09 by amersha          ###   ########.fr       */
+/*   Updated: 2025/10/09 01:14:08 by amersha          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,28 +18,23 @@
 class Fixed {
 private:
     int                 _raw;
-    static const int    _fractionalBits; // 8
+    static const int    _fractionalBits;
 
 public:
-    // Orthodox Canonical Form
     Fixed();
     Fixed(const Fixed& other);
     Fixed& operator=(const Fixed& other);
     ~Fixed();
 
-    // ex01 constructors
     Fixed(const int value);
     Fixed(const float value);
 
-    // ex01 conversions
     float toFloat(void) const;
     int   toInt(void) const;
 
-    // ex00 accessors
     int  getRawBits(void) const;
     void setRawBits(int const raw);
 
-    // ex02 operators
     bool operator>(const Fixed& rhs) const;
     bool operator<(const Fixed& rhs) const;
     bool operator>=(const Fixed& rhs) const;
@@ -52,9 +47,9 @@ public:
     Fixed operator*(const Fixed& rhs) const;
     Fixed operator/(const Fixed& rhs) const;
 
-    Fixed& operator++();   // pre
+    Fixed& operator++();
     Fixed& operator--();
-    Fixed  operator++(int); // post
+    Fixed  operator++(int);
     Fixed  operator--(int);
 
     static Fixed&       min(Fixed& a, Fixed& b);
@@ -65,4 +60,4 @@ public:
 
 std::ostream& operator<<(std::ostream& os, const Fixed& f);
 
-#endif // FIXED_HPP
+#endif

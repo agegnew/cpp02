@@ -6,7 +6,7 @@
 /*   By: amersha <amersha@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/26 12:31:39 by amersha           #+#    #+#             */
-/*   Updated: 2025/09/26 12:31:45 by amersha          ###   ########.fr       */
+/*   Updated: 2025/10/09 01:15:12 by amersha          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,11 +21,10 @@ private:
     const Fixed _y;
 
 public:
-    // Orthodox Canonical Form (with const members)
-    Point();                               // x=0, y=0
-    Point(const float x, const float y);   // from floats
+    Point();
+    Point(const float x, const float y);
     Point(const Point& other);
-    Point& operator=(const Point& other);  // cannot actually reassign consts
+    Point& operator=(const Point& other);
     ~Point();
 
     const Fixed& getX(void) const;
@@ -34,4 +33,4 @@ public:
 
 bool bsp(Point const a, Point const b, Point const c, Point const point);
 
-#endif // POINT_HPP
+#endif
